@@ -43,6 +43,7 @@ import {
   Plus,
   Minus
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import './index.css';
 
 ChartJS.register(
@@ -1585,6 +1586,7 @@ export default function App() {
           </footer>
         </div>
       </main>
+      <Analytics />
     </div>
   );
 }
